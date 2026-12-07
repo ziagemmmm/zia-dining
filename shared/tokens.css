@@ -1,0 +1,237 @@
+/* Z Dining — Botanical Frosted Glass Design System Tokens (Light & Dark) */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/Vazirmatn-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Base Canvas & Mesh Orbs */
+  --bg-canvas: #EEF3F0;
+  --orb-1: rgba(15, 92, 70, 0.20);
+  --orb-2: rgba(26, 148, 118, 0.16);
+  --orb-3: rgba(227, 179, 92, 0.22);
+
+  /* Frosted Glass Surfaces */
+  --glass-bg: rgba(255, 253, 249, 0.72);
+  --glass-bg-strong: rgba(255, 253, 249, 0.86);
+  --glass-bg-soft: rgba(255, 253, 249, 0.48);
+  --glass-bg-hover: rgba(255, 253, 249, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.75);
+  --glass-border-subtle: rgba(15, 92, 70, 0.10);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --glass-shadow: 0 8px 30px rgba(15, 45, 34, 0.07);
+  --glass-shadow-hover: 0 12px 34px rgba(15, 45, 34, 0.11);
+  --glass-blur: blur(18px) saturate(160%);
+
+  /* Solid Fallbacks */
+  --bg-surface: #FFFDF9;
+  --bg-surface-alt: rgba(235, 241, 237, 0.65);
+  --border-subtle: rgba(15, 92, 70, 0.12);
+  --border-strong: rgba(15, 92, 70, 0.24);
+
+  /* Text Hierarchy */
+  --text-primary: #141C18;
+  --text-secondary: #48564F;
+  --text-muted: #68766F;
+  --text-inverse: #FFFDF9;
+
+  /* Brand Identity */
+  --brand-primary: #0F5C46;
+  --brand-primary-hover: #0A4433;
+  --brand-soft: rgba(15, 92, 70, 0.12);
+  --brand-soft-text: #0A4433;
+  --brand-accent: #C9933B;
+  --brand-glow: rgba(15, 92, 70, 0.22);
+
+  /* Meal Semantic Pills */
+  --meal-breakfast-bg: rgba(251, 243, 220, 0.92);
+  --meal-breakfast-text: #7D5000;
+  --meal-lunch-bg: rgba(220, 241, 232, 0.92);
+  --meal-lunch-text: #0B4A37;
+  --meal-dinner-bg: rgba(225, 234, 248, 0.92);
+  --meal-dinner-text: #1B4275;
+  --meal-empty-bg: rgba(232, 236, 233, 0.72);
+  --meal-empty-text: #5E6863;
+
+  /* Status */
+  --status-warning-bg: rgba(251, 243, 220, 0.92);
+  --status-warning-text: #7D5000;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  --font-sans: "Vazirmatn", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms;
+  --dur-base: 220ms;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: #0A1310;
+  --orb-1: rgba(16, 122, 92, 0.34);
+  --orb-2: rgba(20, 150, 128, 0.24);
+  --orb-3: rgba(227, 179, 92, 0.16);
+
+  --glass-bg: rgba(20, 33, 28, 0.68);
+  --glass-bg-strong: rgba(22, 37, 31, 0.84);
+  --glass-bg-soft: rgba(18, 29, 25, 0.50);
+  --glass-bg-hover: rgba(28, 45, 38, 0.80);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-border-subtle: rgba(255, 255, 255, 0.08);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  --glass-shadow: 0 10px 32px rgba(0, 0, 0, 0.38);
+  --glass-shadow-hover: 0 14px 38px rgba(0, 0, 0, 0.48);
+
+  --bg-surface: #13201B;
+  --bg-surface-alt: rgba(28, 44, 38, 0.60);
+  --border-subtle: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.22);
+
+  --text-primary: #F2F6F4;
+  --text-secondary: #B0C0B8;
+  --text-muted: #84968E;
+  --text-inverse: #FFFDF9;
+
+  --brand-primary: #188B6A;
+  --brand-primary-hover: #1EA47E;
+  --brand-soft: rgba(24, 139, 106, 0.22);
+  --brand-soft-text: #7BE0BF;
+  --brand-accent: #E3B35C;
+  --brand-glow: rgba(24, 139, 106, 0.32);
+
+  --meal-breakfast-bg: rgba(227, 179, 92, 0.18);
+  --meal-breakfast-text: #F5CD7E;
+  --meal-lunch-bg: rgba(24, 139, 106, 0.24);
+  --meal-lunch-text: #7BE0BF;
+  --meal-dinner-bg: rgba(96, 152, 232, 0.22);
+  --meal-dinner-text: #9CC5FF;
+  --meal-empty-bg: rgba(255, 255, 255, 0.06);
+  --meal-empty-text: #8A9A92;
+
+  --status-warning-bg: rgba(227, 179, 92, 0.20);
+  --status-warning-text: #F5CD7E;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-canvas);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background-color: var(--bg-canvas);
+  font-variant-numeric: tabular-nums;
+  position: relative;
+}
+
+/* Fixed Ambient Mesh Backdrop for Frosted Glass */
+.ambient-mesh {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background:
+    radial-gradient(640px 520px at 88% 8%, var(--orb-1), transparent 70%),
+    radial-gradient(560px 480px at 12% 24%, var(--orb-2), transparent 70%),
+    radial-gradient(520px 440px at 50% 92%, var(--orb-3), transparent 72%);
+}
+
+::selection {
+  background-color: var(--brand-soft);
+  color: var(--brand-soft-text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root,
+  [data-theme="light"],
+  [data-theme="dark"] {
+    --glass-bg: var(--bg-surface);
+    --glass-bg-strong: var(--bg-surface);
+    --glass-bg-soft: var(--bg-surface);
+    --glass-blur: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
