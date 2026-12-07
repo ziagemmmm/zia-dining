@@ -1,0 +1,15 @@
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/shared/*
+  Cache-Control: public, max-age=86400
+
+/export/*
+  Cache-Control: public, max-age=86400
+
+/index.html
+  Cache-Control: public, max-age=300
+
+/sync.js
+  Cache-Control: public, max-age=0, must-revalidate
+  Access-Control-Allow-Origin: *

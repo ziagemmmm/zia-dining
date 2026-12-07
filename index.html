@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F5C46" />
+  <title>Self</title>
+  <link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="icon" type="image/png" href="assets/icons/icon-128.png" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-128.png" />
+  <link rel="stylesheet" href="shared/tokens.css" />
+  <link rel="stylesheet" href="mobile.css" />
+</head>
+<body>
+  <div class="ambient-mesh" aria-hidden="true"></div>
+
+  <div class="mobile-shell">
+    <div class="double-bezel-frame">
+      <div class="double-bezel-core">
+        <header class="app-header">
+          <div class="brand-lockup">
+            <span id="brand-mark" class="brand-mark"></span>
+            <div class="brand-text">
+              <span class="brand-name" dir="ltr">Zia Dining</span>
+              <span id="today-date" class="today-date">...</span>
+            </div>
+          </div>
+          <div class="header-actions">
+            <button id="theme-btn" class="icon-btn" type="button" title="تغییر تم" aria-label="تغییر تم روشن و تاریک">
+              <span id="theme-icon"></span>
+            </button>
+            <button id="refresh-btn" class="icon-btn" type="button" title="به‌روزرسانی اطلاعات" aria-label="به‌روزرسانی اطلاعات">
+              <span id="refresh-icon"></span>
+            </button>
+          </div>
+        </header>
+
+        <div class="week-switcher" role="tablist" aria-label="انتخاب هفته">
+          <button class="week-tab" data-week="prev" type="button" role="tab" aria-selected="false">هفته قبل</button>
+          <button class="week-tab active" data-week="current" type="button" role="tab" aria-selected="true">این هفته</button>
+          <button class="week-tab" data-week="next" type="button" role="tab" aria-selected="false">هفته بعد</button>
+        </div>
+
+        <div id="status-banner" class="status-banner hidden" role="status"></div>
+
+        <main id="schedule-main" class="schedule-main">
+          <!-- Meal Schedule or Bookmarklet Setup rendered by mobile.js -->
+        </main>
+
+        <footer class="app-footer">
+          <button id="download-png-btn" class="btn btn-primary" type="button" disabled>
+            <span id="download-icon" class="btn-icon"></span>
+            <span id="download-label">دریافت عکس برنامه (PNG)</span>
+          </button>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="shared/jalali.js"></script>
+  <script src="shared/storage.js"></script>
+  <script src="shared/icons.js"></script>
+  <script src="shared/analytics.js"></script>
+  <script src="export/poster-engine.js"></script>
+  <script src="mobile.js"></script>
+</body>
+</html>
